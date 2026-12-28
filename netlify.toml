@@ -1,0 +1,4 @@
+# Reassemble the unchanged station MP3 during static deployment.
+[build]
+  command = "cat audio-parts/show-sample.part-* > show-sample.mp3 && echo 'b47a833a88020ca4902c7c19358275cec358f445d526ff8fa2a5c1ea9608d652  show-sample.mp3' | sha256sum -c - && rm -- audio-parts/show-sample.part-*"
+  publish = "."
